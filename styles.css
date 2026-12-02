@@ -19,7 +19,7 @@ body {
 
 .row {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1280px;
   margin: 0 auto;
 }
 
@@ -329,7 +329,53 @@ header .row {
   margin: 32px 0;
 }
 
-/* EMAIL INPUT */
+.header__email {
+  width: 100%;
+  max-width: 448px;
+  height: 68px;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.header__email--btn {
+  z-index: 2;
+  margin: 8px;
+  height: calc(100% - 16px);
+  border-radius: 500px;
+  width: 160px;
+  border: none;
+  background-color: #6415ff;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  transition: all 300ms ease;
+}
+
+.header__email--btn:hover {
+  background-color: #3c0d99;
+}
+
+.header__email--input {
+  width: 100%;
+  border-radius: 500px;
+  border: 2px solid #e5e7eb;
+  padding: 20px 192px 20px 32px;
+  color: #243e63;
+  font-size: 16px;
+  font-weight: 500;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  transition: border-color 300ms;
+}
+
+.header__email--input::placeholder {
+  font-weight: 500;
+  color: #9eaabd;
+}
 
 .header__customers--title {
   margin-top: 80px;
